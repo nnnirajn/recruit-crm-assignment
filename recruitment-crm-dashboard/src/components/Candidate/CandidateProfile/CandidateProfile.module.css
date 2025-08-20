@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@400;500;590;600&display=swap');
+
+.candidateProfile {
+  padding: 0;
+  width: 100%;
+  background-color: #F9FAFB;
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.headerNav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  margin-bottom: 0;
+  font-size: 14px;
+  background-color: #F8F9FA; 
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6B7280;
+}
+
+.breadcrumbLink {
+  color: #1F5FAC;
+  cursor: pointer;
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 590; 
+  font-size: 13px; 
+  line-height: 20px; 
+  letter-spacing: 0%;
+  vertical-align: middle; 
+}
+
+.breadcrumbSeparator {
+  color: #1F5FAC;
+  font-weight: 590;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumbCurrent {
+  color: #495057; 
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 590;
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.breadcrumbId {
+  color: #343A40; 
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  border : 1px;
+}
+.breadcrumbIdBorder{
+  border: 1px solid #E9ECEF;
+  padding : 0px 7px;
+  border-radius: 5px;
+}
+
+.headerActions {
+  display: flex;
+  gap: 12px;
+}
+
+.headerButton {
+  padding: 8px 16px;
+  background-color: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #343A40;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  font-weight: 500;
+}
+
+.headerButton:hover {
+  background-color: #F9FAFB;
+  border-color: #D1D5DB;
+}
+
+
+.headerDividerLine {
+  height: 1px;
+  background-color: #E5E7EB;
+  margin: 0;
+}
+
+
+.profileHeader {
+  background-color: white;
+  border: none;
+  border-radius: 0;
+  margin-bottom: 0;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.profileContent {
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.profileLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+
+.profileAvatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #CCE8DC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.avatarImage {
+  width: 27px;
+  height: 27px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.profileInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nameSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.candidateName {
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 590;
+  font-size: 18px; 
+  line-height: 100%; 
+  letter-spacing: 0%; 
+  color: #111827;
+  margin: 0;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.socialIcon {
+  width: 17px; 
+  height: 17px; 
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.socialIcon:hover {
+  transform: scale(1.1);
+}
+
+.positionInfo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 400; 
+  font-size: 13px; 
+  line-height: 100%; 
+  letter-spacing: 0%; 
+  color: #6B7280;
+  margin: 0;
+}
+
+.position, .location, .city {
+  color: #495057;
+}
+
+.separator {
+  color: #9CA3AF;
+  font-weight: 400;
+}
+
+.profileRight {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.contactLinkedBadge {
+  height: 30px; 
+  border-radius: 5px; 
+  padding: 3px 16px; 
+  
+
+  background: #FCEAEA; 
+  border: 1px solid #F6C1C1; 
+  color: #E03131; 
+  
+
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 510; 
+  font-size: 13px; 
+  line-height: 100%; 
+  letter-spacing: 0%; 
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.actionButton {
+  width: 36px;
+  height: 36px;
+  background: white;
+  border: 1px solid #CED4DA;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6B7280;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.actionButton:hover {
+  background-color: #F9FAFB;
+  color: #374151;
+  border-color: #D1D5DB;
+}
+
+.dividerLine {
+  height: 1px;
+  background-color: #E5E7EB;
+  margin: 0;
+}
+
+
+.contactSection {
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #FAFBFC;
+}
+
+.contactInfo {
+  display: flex;
+  gap: 32px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px; 
+}
+
+.contactLink {
+  color: #1F5FAC; 
+  text-decoration: none;
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 590; 
+  font-size: 13px; 
+  line-height: 20px; 
+  letter-spacing: 0%; 
+  vertical-align: middle; 
+}
+
+.contactText {
+  color: #1F5FAC; 
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 590; 
+  font-size: 13px; 
+  line-height: 20px; 
+  letter-spacing: 0%; 
+  vertical-align: middle; 
+}
+
+.statusInfo {
+  display: flex;
+  gap: 32px;
+}
+
+.statusItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px; 
+}
+
+.statusText {
+  color: #343A40; 
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 590; 
+  font-size: 13px; 
+  line-height: 20px; 
+  letter-spacing: 0%; 
+  vertical-align: middle; 
+}
+
+
+@media (max-width: 768px) {
+  .candidateProfile {
+    padding: 12px;
+  }
+  
+  .headerNav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  
+  .headerActions {
+    flex-wrap: wrap;
+  }
+  
+  .profileContent {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+  
+  .profileLeft {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  
+  .nameSection {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .socialIcons {
+    margin-top: 4px;
+  }
+  
+  .profileRight {
+    align-items: center;
+    flex-direction: row;
+    justify-content: normal;
+    width: 100%;
+  }
+  
+  .contactSection {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+    padding: 16px;
+  }
+  
+  .contactInfo,
+  .statusInfo {
+    justify-content: space-between;
+    gap: 16px;
+  }
+}
+@media (max-width: 425px) {
+  .headerActions{
+    gap:4px;
+  }
+  .contactInfo{
+    flex-direction: column;
+    gap:3px;
+  }
+
+  .headerButton {
+  padding: 7px 7px;
+
+  font-size: 11px;
+ 
+}
+.headerNav {
+ 
+  padding: 16px 16px;
+  
+}
+
+}

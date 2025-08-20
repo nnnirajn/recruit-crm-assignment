@@ -1,0 +1,38 @@
+/* src/pages/CandidateDetailPage/CandidateDetailPage.module.css */
+
+.pageLayout {
+  display: flex;
+  height: calc(100vh - 64px); /* Subtract header height */
+  overflow: hidden;
+  gap: 0; /* No gap between sections */
+}
+
+.mainContent {
+  flex: 0 0 75%; /* 75% width for CandidateProfile */
+  overflow: auto;
+  min-width: 0;
+  background-color: #F9FAFB;
+}
+
+.notesSection {
+  flex: 0 0 25%; /* 25% width for Notes */
+  overflow: auto;
+  background-color: white;
+  border-left: 1px solid #E5E7EB;
+}
+
+@media (max-width: 1200px) {
+  .pageLayout {
+    flex-direction: column;
+  }
+  
+  .mainContent {
+    flex: 1; /* Take full height on mobile */
+  }
+  
+  .notesSection {
+    flex: 0 0 400px; /* Fixed height on mobile */
+    border-left: none;
+    border-top: 1px solid #E5E7EB;
+  }
+}

@@ -1,0 +1,65 @@
+.editForm {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionTitle {
+  font-family: 'SF Pro Display', sans-serif;
+  font-weight: 590;
+  font-size: 16px;
+  line-height: 100%;
+  color: #111827;
+  margin: 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 24px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+  margin-top: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .fieldGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .actions {
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+  
+  .actions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .editForm {
+    gap: 24px;
+  }
+  
+  .fieldGrid {
+    gap: 16px 20px;
+  }
+}
